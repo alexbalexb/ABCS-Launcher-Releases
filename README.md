@@ -6,7 +6,7 @@ ABCS Launcher заменяет главный экран штатной муль
 
 [Скачать лаунчер](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/latest) · [Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc233.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-27-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
 
-[Установочная флешка ABCS.Flash.Clean](https://disk.yandex.ru/client/disk/ABCS.Flash.Clean)
+[Установочная флешка ABCS.Flash.Clean](https://disk.yandex.ru/d/GXRsmf80FNLrUA)
 
 [Панели](#panels) · [Все настройки](#settings) · [Первый запуск](#start) · [Главная](#home) · [Темы](#theme) · [Климат](#climate) · [Сценарии](#scenes) · [Сплит](#split) · [Руль](#wheel) · [Звук](#sound) · [Wi-Fi](#wifi) · [USB](#usb) · [OBD-II](#obd) · [Ошибки](#dtc) · [Обновления](#updates) · [Как сообщить об ошибке](#bug)
 
