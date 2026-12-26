@@ -11,13 +11,54 @@ import java.io.*;
 import java.util.*;
 import org.xmlpull.v1.XmlPullParser;
 
-final class ProfileRestore {
+public final class ProfileRestore {
     static final String SETUP="abcs.tugella.setup",ACTION=SETUP+".RESTORE_ARDP";
     static final String AUTH=SETUP+".profiles";
     private static final String SIGNER="c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8";
     private static final Set<String> TABLES=new HashSet<>(Arrays.asList(
         "CONNECTION_BEAN","META_LIST","META_KEY","MOST_RECENT","SENT_TEXT"));
 
+    private static final String[] FLAGS={"abcsWindowsLayout","disableImmersive","keepScreenOn","forceLandscape",
+        "leftHandedModeTag","moreDebugLoggingTag","doNotShowDesktopThumbnails","showOnlyConnectionNicknames",
+        "disablePointerOffsetCalculation","localToRemoteClipboardIntegration","remoteToLocalClipboardIntegration"};
+    private static SharedPreferences prefs(Context c){return c.getSharedPreferences("generalSettings",0);}
+    static String snapshot(SharedPreferences s){
+        StringBuilder value=new StringBuilder("v1");
+        for(int i=0;i<FLAGS.length;i++)value.append(s.getBoolean(FLAGS[i],i==0||i>=9)?'1':'0');
+        return value+","+s.getInt("scrollSpeed",6)+","+s.getInt("touchpadSensitivity",4)+","+s.getString("softwareKeyboardType","0");
+    }
+    static SharedPreferences.Editor parse(SharedPreferences s,String value)throws IOException{
+        if(value==null)return null;
+        if(!value.matches("v1[01]{11},([0-9]|1[0-9]|20),([0-9]|1[01]),(0|1|145)"))throw new IOException();
+        String[] parts=value.split(",");
+        SharedPreferences.Editor e=s.edit();
+        for(int i=0;i<FLAGS.length;i++)e.putBoolean(FLAGS[i],value.charAt(i+2)=='1');
+        return e.putInt("scrollSpeed",Integer.parseInt(parts[1])).putInt("touchpadSensitivity",Integer.parseInt(parts[2]))
+            .putString("softwareKeyboardType",parts[3]);
+    }
+    public static void export(Context c,Uri uri,OutputStream out,SQLiteDatabase db)throws IOException{
+        if(uri==null||!AUTH.equals(uri.getAuthority())){
+            com.iiordanov.bVNC.Utils.exportSettingsToXml(out,db);
+            return;
+        }
+        try(OutputStream target=out){
+            ByteArrayOutputStream buffer=new ByteArrayOutputStream();
+            com.iiordanov.bVNC.Utils.exportSettingsToXml(buffer,db);
+            byte[] bytes=buffer.toByteArray();
+            try{
+                String value=snapshot(prefs(c));
+                parse(prefs(c),value);
+                byte[] attr=(" abcsGlobal='"+value+"'").getBytes("UTF-8");
+                String head=new String(bytes,0,Math.min(512,bytes.length),"ISO-8859-1");
+                int pos=head.indexOf("<database");
+                if(pos<0||bytes.length+attr.length>8388608)throw new IOException();
+                pos+=9;
+                target.write(bytes,0,pos);
+                target.write(attr);
+                target.write(bytes,pos,bytes.length-pos);
+            }finally{Arrays.fill(bytes,(byte)0);}
+        }
+    }
     static boolean authorized(ConnectionGridActivity a){
         try{
             if(android.os.Build.VERSION.SDK_INT<28||!SETUP.equals(a.getCallingPackage()))return false;
@@ -44,6 +85,7 @@ final class ProfileRestore {
             p.setFeature(XmlPullParser.FEATURE_PROCESS_DOCDECL,false);
             p.setInput(new ByteArrayInputStream(data,0,size),"UTF-8");
             SQLiteDatabase db=helper.getWritableDatabase();
+            SharedPreferences.Editor global=null;
             db.beginTransaction();
             try{
                 int count=0;
@@ -54,7 +96,7 @@ final class ProfileRestore {
                     if(ev==XmlPullParser.END_TAG){if(p.getDepth()==2)table=null;continue;}
                     if(ev==XmlPullParser.TEXT&&p.isWhitespace())continue;
                     if(ev!=XmlPullParser.START_TAG)throw new IOException();
-                    if(p.getDepth()==1&&"database".equals(p.getName())&&!root){root=true;continue;}
+                    if(p.getDepth()==1&&"database".equals(p.getName())&&!root){root=true;global=parse(prefs(a),p.getAttributeValue(null,"abcsGlobal"));continue;}
                     if(p.getDepth()==2&&"table".equals(p.getName())){
                         table=p.getAttributeValue(null,"table_name");
                         if(!TABLES.contains(table)||!tables.add(table))throw new IOException();
@@ -83,6 +125,7 @@ final class ProfileRestore {
                     }
                 }
                 if(count==0||!root)throw new IOException();
+                if(global!=null&&!global.commit())throw new IOException();
                 db.setTransactionSuccessful();
                 return count;
             }finally{db.endTransaction();}

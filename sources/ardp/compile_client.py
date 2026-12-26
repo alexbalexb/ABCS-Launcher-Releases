@@ -5,6 +5,7 @@ from pathlib import Path
 
 def compile_client(root,output,sdk,android):
     api={
+        'com.iiordanov.bVNC.Utils':'class Utils { public static native void exportSettingsToXml(java.io.OutputStream o,net.sqlcipher.database.SQLiteDatabase db); }',
         'com.undatech.opaque.ConnectionGridActivity':'class ConnectionGridActivity extends android.app.Activity { public native void abcsLoadProfiles(); }',
         'com.iiordanov.bVNC.Database':'class Database { public native net.sqlcipher.database.SQLiteDatabase getWritableDatabase(); public static native void setPassword(String key); public native void close(); }',
         'net.sqlcipher.Cursor':'interface Cursor extends android.database.Cursor {}',

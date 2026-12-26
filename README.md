@@ -4,7 +4,7 @@ ABCS Launcher заменяет главный экран штатной муль
 
 Выберите приложения и кнопки климата для главного экрана. Откройте навигатор и плеер рядом, меняйте температуру, не сворачивая карту, или настройте автоматический подогрев руля и сидений.
 
-[Скачать лаунчер](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/latest) · [Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc233.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-27-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
+[Скачать лаунчер](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/latest) · [Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc233.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-28-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
 
 [Установочная флешка ABCS.Flash.Clean](https://disk.yandex.ru/d/GXRsmf80FNLrUA)
 

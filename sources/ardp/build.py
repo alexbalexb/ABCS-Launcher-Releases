@@ -1,4 +1,4 @@
-"""Rebuild unsigned ABCS aRDP 6.5.0-27 from the original free ARM64 release."""
+"""Rebuild unsigned ABCS aRDP 6.5.0-28 from the original free ARM64 release."""
 import hashlib,sys,subprocess as sp
 from pathlib import Path
 root=Path(__file__).resolve().parent
