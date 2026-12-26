@@ -64,7 +64,7 @@ ABCS Launcher заменяет главный экран штатной муль
 <a id="settings"></a>
 ## Все настройки
 
-[![Настройки ABCS Launcher 1.2.7, сборка 391](images/settings-dark.png)](images/settings-dark.png)
+[![Настройки ABCS Launcher 1.2.7](images/settings-dark.png)](images/settings-dark.png)
 
 ### Левая колонка
 
