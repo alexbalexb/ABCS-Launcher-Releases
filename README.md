@@ -4,6 +4,8 @@
 
 [Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA) · [Как установить](#start)
 
+🎬 [Установка и настройка · 4:15](https://disk.yandex.ru/i/HPXJMqUkbx5D6Q) · [Обзор функций · 4:09](https://disk.yandex.ru/i/gxnHaPUGeuozLQ)
+
 [Скачать лаунчер](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/latest) · [Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc233.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-28-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
 
 <a id="home"></a>
