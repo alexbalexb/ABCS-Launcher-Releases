@@ -7,7 +7,7 @@
 🎬 [Обзор функций лаунчера · 4:09](https://disk.yandex.ru/i/gxnHaPUGeuozLQ)<br>
 🎬 [Установка и настройка · 4:15](https://disk.yandex.ru/i/HPXJMqUkbx5D6Q)
 
-[Скачать лаунчер](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/latest) · [Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc233.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-29-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
+[Скачать лаунчер](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/latest) · [Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc235.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-29-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
 
 <a id="home"></a>
 | Светлая тема | Тёмная тема |
@@ -110,7 +110,7 @@
 <details>
 <summary>Как подключить Wi-Fi Audio</summary>
 
-1. Установите [ABCS Wi-Fi Audio](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc233.apk) на телефон с Android 10 или новее.
+1. Установите [ABCS Wi-Fi Audio](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc235.apk) на телефон с Android 10 или новее.
 2. Подключите ГУ к точке доступа телефона или оба устройства к одной сети Wi-Fi.
 3. На ГУ выберите **Настройки → Музыка → Wi-Fi → Приёмник Wi-Fi → Включить приём**.
 4. Введите на телефоне адрес и четырёхзначный код с экрана ГУ. Код действует три минуты. Нажмите **Проверить звук** и подтвердите подключение на ГУ.
