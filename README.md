@@ -8,6 +8,27 @@ ABCS Launcher заменяет главный экран штатной муль
 
 [Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA)
 
+<details>
+<summary>ABCS Setup 1.20.01 · светлая тема</summary>
+
+**Общие настройки**
+
+[![Общие настройки](images/setup-general-light.png)](images/setup-general-light.png)
+
+**WireGuard**
+
+[![WireGuard](images/setup-wireguard-light.png)](images/setup-wireguard-light.png)
+
+**Car GNSS Bridge**
+
+[![Car GNSS Bridge](images/setup-gnss-light.png)](images/setup-gnss-light.png)
+
+**Итоги**
+
+[![Итоги](images/setup-summary-light.png)](images/setup-summary-light.png)
+
+</details>
+
 [Панели](#panels) · [Все настройки](#settings) · [Первый запуск](#start) · [Главная](#home) · [Темы](#theme) · [Климат](#climate) · [Сценарии](#scenes) · [Сплит](#split) · [Руль](#wheel) · [Звук](#sound) · [Wi-Fi](#wifi) · [USB](#usb) · [OBD-II](#obd) · [Ошибки](#dtc) · [Обновления](#updates) · [Как сообщить об ошибке](#bug)
 
 [![Главный экран ABCS Launcher](images/home-light.png)](images/home-light.png)
