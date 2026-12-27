@@ -50,9 +50,9 @@
 |:---:|:---:|
 | [![Компактная панель климата](images/compact-light.png)](images/compact-light.png) | [![Исполнитель и песня](images/track-dark.png)](images/track-dark.png) |
 
-| Яркость | Выбор команды |
+| Яркость в тёмной теме | Выбор команды |
 |:---:|:---:|
-| [![Регулировка яркости у левого края обоев в дневном режиме](images/brightness-dark.png)](images/brightness-dark.png) | [![Выбор команды для кнопки климата](images/climate-picker-dark.png)](images/climate-picker-dark.png) |
+| [![Регулировка яркости в тёмной теме](images/brightness-dark.png)](images/brightness-dark.png) · [Светлая тема](images/brightness-light.png) | [![Выбор команды для кнопки климата](images/climate-picker-dark.png)](images/climate-picker-dark.png) |
 
 </details>
 
