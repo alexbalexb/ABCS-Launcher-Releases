@@ -6,11 +6,11 @@
 
 GEELY TUGELLA, KNEWSTAR 001
 
-[Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA) · [Как установить](#start)
+[Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA) · [Инструкция по установке Release и Beta (PDF)](ABCS.Flash.Beta.pdf) · [Как установить](#start)
 
 ### ABCS Launcher 1.3.0 Beta
 
-[Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc427/ABCS.Launcher-1.3.0-vc427.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) · [Инструкция Beta (PDF)](ABCS.Flash.Beta.pdf)
+[Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc427/ABCS.Launcher-1.3.0-vc427.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA)
 
 <details><summary><b>Совместимые автомобили и требования Beta</b></summary>
 
