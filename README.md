@@ -6,23 +6,23 @@
 
 ### ABCS Launcher 1.3.0 Beta для Geely
 
-[Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc424/ABCS.Launcher-1.3.0-vc424.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) · [Инструкция Beta (PDF)](ABCS.Flash.Beta.pdf)
+[Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc425/ABCS.Launcher-1.3.0-vc425.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) · [Инструкция Beta (PDF)](ABCS.Flash.Beta.pdf)
 
-<details><summary><b>Совместимые автомобили и ограничения Beta</b></summary>
+<details><summary><b>Совместимые автомобили и требования Beta</b></summary>
 
 До сброса проверьте код головного устройства. Флешка рассчитана на горизонтальные ГУ ECARX с Android 9, ARM64 и поддержкой установки из <code>/data/preinstall_app</code>. В одной модели автомобиля встречаются разные ГУ.
 
 | Автомобиль | Код ГУ для Beta |
 |---|---|
-| Geely Tugella, Knewstar 001 | FY11J |
+| Geely FY11, Knewstar 001 | FY11J |
 | Geely Coolray, Belgee X50 | SX11-LA, SX11-A3, SX11A3, BX11A |
 | Geely Atlas Pro, Belgee X70 | NL-3B, NL-3BC |
 | Geely Emgrand, Belgee S50 | SS11A |
 | Geely Okavango | G836J |
 
-**На FY11J** сохранены функции Tugella. На остальных ГУ климат работает только на просмотр, доступны программный эквалайзер и стандартные параметры OBD-II. Сценарии климата, аппаратный эквалайзер, чтение и сброс ошибок по блокам отключены.
+**Сборка 425** автоматически определяет доступные сигналы автомобиля. Климат, аппаратный эквалайзер и диагностика зависят от оснащения и прошивки. Для чтения и сброса ошибок нужен совместимый адаптер. Удалённый экран доступен при запущенном лаунчере и авторизованном подключении.
 
-Инструкция и видео показывают установку на Tugella. Полный цикл установки Beta на всех перечисленных автомобилях пока не проверен. Если прошивка или меню отличаются, остановитесь до сброса.
+В [папке Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) есть обзор функций и видео установки. Полный цикл установки на всех перечисленных ГУ пока не проверен. Если прошивка или меню отличаются, остановитесь до сброса.
 
 </details>
 
