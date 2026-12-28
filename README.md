@@ -1,10 +1,14 @@
-# ABCS Launcher для Geely Tugella
+# ABCS Launcher для Geely, Belgee и Knewstar
 
 Новый главный экран для штатной мультимедийной системы. Откройте карту и плеер рядом, меняйте температуру поверх навигатора и включайте подогревы одним нажатием или автоматически при запуске двигателя.
 
+### ABCS Launcher 1.2.7 Release
+
+GEELY TUGELLA, KNEWSTAR 001
+
 [Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA) · [Как установить](#start)
 
-### ABCS Launcher 1.3.0 Beta для Geely
+### ABCS Launcher 1.3.0 Beta
 
 [Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc427/ABCS.Launcher-1.3.0-vc427.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) · [Инструкция Beta (PDF)](ABCS.Flash.Beta.pdf)
 
@@ -14,11 +18,11 @@
 
 | Автомобиль | Код ГУ для Beta |
 |---|---|
-| Geely FY11, Knewstar 001 | FY11J |
-| Geely Coolray, Belgee X50 | SX11-LA, SX11-A3, SX11A3, BX11A |
-| Geely Atlas Pro, Belgee X70 | NL-3B, NL-3BC |
-| Geely Emgrand, Belgee S50 | SS11A |
-| Geely Okavango | G836J |
+| GEELY TUGELLA, KNEWSTAR 001 | FY11J |
+| GEELY COOLRAY, BELGEE X50 | SX11-LA, SX11-A3, SX11A3, BX11A |
+| GEELY ATLAS PRO, BELGEE X70 | NL-3B, NL-3BC |
+| GEELY EMGRAND, BELGEE S50 | SS11A |
+| GEELY OKAVANGO | G836J |
 
 **Сборка 427** автоматически определяет доступные сигналы автомобиля. Климат, аппаратный эквалайзер и диагностика зависят от оснащения и прошивки. Для чтения и сброса ошибок нужен совместимый адаптер. Удалённый экран доступен при запущенном лаунчере и авторизованном подключении.
 
