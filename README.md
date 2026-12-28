@@ -4,6 +4,28 @@
 
 [Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA) · [Как установить](#start)
 
+### ABCS Launcher 1.3.0 Beta для Geely
+
+[Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc424/ABCS.Launcher-1.3.0-vc424.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) · [Инструкция Beta (PDF)](ABCS.Flash.Beta.pdf)
+
+<details><summary><b>Совместимые автомобили и ограничения Beta</b></summary>
+
+До сброса проверьте код головного устройства. Флешка рассчитана на горизонтальные ГУ ECARX с Android 9, ARM64 и поддержкой установки из <code>/data/preinstall_app</code>. В одной модели автомобиля встречаются разные ГУ.
+
+| Автомобиль | Код ГУ для Beta |
+|---|---|
+| Geely Tugella, Knewstar 001 | FY11J |
+| Geely Coolray, Belgee X50 | SX11-LA, SX11-A3, SX11A3, BX11A |
+| Geely Atlas Pro, Belgee X70 | NL-3B, NL-3BC |
+| Geely Emgrand, Belgee S50 | SS11A |
+| Geely Okavango | G836J |
+
+**На FY11J** сохранены функции Tugella. На остальных ГУ климат работает только на просмотр, доступны программный эквалайзер и стандартные параметры OBD-II. Сценарии климата, аппаратный эквалайзер, чтение и сброс ошибок по блокам отключены.
+
+Инструкция и видео показывают установку на Tugella. Полный цикл установки Beta на всех перечисленных автомобилях пока не проверен. Если прошивка или меню отличаются, остановитесь до сброса.
+
+</details>
+
 🎬 [Обзор функций лаунчера · 5:00](https://disk.yandex.ru/i/f9AGc3LM7Wc7OQ)<br>
 🎬 [Установка и настройка · 5:35](https://disk.yandex.ru/i/seMxGf3YBq7GjQ)
 
