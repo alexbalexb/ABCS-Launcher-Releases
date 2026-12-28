@@ -8,11 +8,15 @@
 
 GEELY TUGELLA, KNEWSTAR 001
 
+**ГУ IHU520G не поддерживается.**
+
 [Скачать APK 1.2.7 Release](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.2.7-vc422/ABCS.Launcher-1.2.7-vc422.apk) · [Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA)
 
 ### ABCS Launcher 1.3.0 Beta
 
 GEELY TUGELLA, KNEWSTAR 001, GEELY COOLRAY, BELGEE X50, GEELY ATLAS PRO, BELGEE X70, GEELY EMGRAND, BELGEE S50, GEELY OKAVANGO
+
+**ГУ IHU520G не поддерживается.**
 
 [Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc427/ABCS.Launcher-1.3.0-vc427.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA)
 
