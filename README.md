@@ -8,7 +8,7 @@
 
 GEELY TUGELLA, KNEWSTAR 001
 
-[Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA) · [Как установить](#start)
+[Скачать APK 1.2.7 Release](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.2.7-vc422/ABCS.Launcher-1.2.7-vc422.apk) · [Установочная флешка ABCS.Flash](https://disk.yandex.ru/d/GXRsmf80FNLrUA)
 
 ### ABCS Launcher 1.3.0 Beta
 
@@ -34,7 +34,7 @@ GEELY TUGELLA, KNEWSTAR 001
 
 🎬 [Обзор функций лаунчера · 5:00](https://disk.yandex.ru/i/f9AGc3LM7Wc7OQ)<br>
 🎬 [Установка и настройка · 5:35](https://disk.yandex.ru/i/seMxGf3YBq7GjQ)<br>
-📖 [Инструкция по установке Release и Beta (PDF)](ABCS.Flash.Beta.pdf)
+📖 [Инструкция по установке (PDF)](ABCS.Flash.Beta.pdf)
 
 [Скачать лаунчер](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/latest) · [Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc235.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-29-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
 
