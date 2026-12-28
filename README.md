@@ -12,6 +12,8 @@ GEELY TUGELLA, KNEWSTAR 001
 
 ### ABCS Launcher 1.3.0 Beta
 
+GEELY TUGELLA, KNEWSTAR 001, GEELY COOLRAY, BELGEE X50, GEELY ATLAS PRO, BELGEE X70, GEELY EMGRAND, BELGEE S50, GEELY OKAVANGO
+
 [Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc427/ABCS.Launcher-1.3.0-vc427.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA)
 
 <details><summary><b>Совместимые автомобили и требования Beta</b></summary>
@@ -36,7 +38,7 @@ GEELY TUGELLA, KNEWSTAR 001
 🎬 [Установка и настройка · 5:35](https://disk.yandex.ru/i/seMxGf3YBq7GjQ)<br>
 📖 [Инструкция по установке (PDF)](ABCS.Flash.Beta.pdf)
 
-[Скачать лаунчер](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/latest) · [Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc235.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-29-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
+[Скачать Wi-Fi Audio на телефон](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS.WiFi.Audio-1.2.6-vc235.apk) · [Скачать ABCS aRDP на ГУ](https://github.com/alexbalexb/ABCS-Launcher-Releases/raw/refs/heads/main/ABCS-RDP-6.5.0-29-arm64.apk) · [Исходники aRDP](sources/ardp/README.md) · [Все выпуски](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases)
 
 <a id="home"></a>
 | Светлая тема | Тёмная тема |
