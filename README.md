@@ -6,7 +6,7 @@
 
 ### ABCS Launcher 1.3.0 Beta для Geely
 
-[Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc426/ABCS.Launcher-1.3.0-vc426.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) · [Инструкция Beta (PDF)](ABCS.Flash.Beta.pdf)
+[Скачать APK 1.3.0 Beta](https://github.com/alexbalexb/ABCS-Launcher-Releases/releases/download/v1.3.0-vc427/ABCS.Launcher-1.3.0-vc427.apk) · [Установочная флешка ABCS.Flash.Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) · [Инструкция Beta (PDF)](ABCS.Flash.Beta.pdf)
 
 <details><summary><b>Совместимые автомобили и требования Beta</b></summary>
 
@@ -20,7 +20,7 @@
 | Geely Emgrand, Belgee S50 | SS11A |
 | Geely Okavango | G836J |
 
-**Сборка 426** автоматически определяет доступные сигналы автомобиля. Климат, аппаратный эквалайзер и диагностика зависят от оснащения и прошивки. Для чтения и сброса ошибок нужен совместимый адаптер. Удалённый экран доступен при запущенном лаунчере и авторизованном подключении.
+**Сборка 427** автоматически определяет доступные сигналы автомобиля. Климат, аппаратный эквалайзер и диагностика зависят от оснащения и прошивки. Для чтения и сброса ошибок нужен совместимый адаптер. Удалённый экран доступен при запущенном лаунчере и авторизованном подключении.
 
 В [папке Beta](https://disk.yandex.ru/d/prgr5LudqYoLkA) есть обзор функций и видео установки. Полный цикл установки на всех перечисленных ГУ пока не проверен. Если прошивка или меню отличаются, остановитесь до сброса.
 
