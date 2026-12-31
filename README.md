@@ -4,7 +4,7 @@
 
 💬 [Группа ABCS Launcher в Telegram](https://t.me/ABCSLauncher)
 
-### ABCS Launcher 1.3.0
+### ABCS Launcher 1.3.0 Release и 1.3.1 Beta
 
 GEELY TUGELLA, KNEWSTAR 001, GEELY COOLRAY, BELGEE X50, GEELY ATLAS PRO, BELGEE X70, GEELY EMGRAND, BELGEE S50, GEELY OKAVANGO
 
@@ -25,7 +25,7 @@ GEELY TUGELLA, KNEWSTAR 001, GEELY COOLRAY, BELGEE X50, GEELY ATLAS PRO, BELGEE 
 | GEELY EMGRAND, BELGEE S50 | SS11A |
 | GEELY OKAVANGO | G836J |
 
-**ABCS Launcher 1.3.0** автоматически определяет доступные сигналы автомобиля. Климат, аппаратный эквалайзер и диагностика зависят от оснащения и прошивки. Для чтения и сброса ошибок нужен совместимый адаптер.
+**ABCS Launcher** автоматически определяет доступные сигналы автомобиля. Климат, аппаратный эквалайзер и диагностика зависят от оснащения и прошивки. Для чтения и сброса ошибок нужен совместимый адаптер.
 
 В обоих комплектах есть обзор функций и видео установки. Полный цикл установки на всех перечисленных ГУ пока не проверен. Если прошивка или меню отличаются, остановитесь до сброса.
 
