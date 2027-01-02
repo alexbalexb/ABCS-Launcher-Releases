@@ -4,7 +4,7 @@
 
 💬 [Группа ABCS Launcher в Telegram](https://t.me/ABCSLauncher)
 
-### ABCS Launcher 1.3.0 Release и 1.3.2 Beta
+### ABCS Launcher 1.3.2 Release и Beta
 
 GEELY TUGELLA, KNEWSTAR 001, GEELY COOLRAY, BELGEE X50, GEELY ATLAS PRO, BELGEE X70, GEELY EMGRAND, BELGEE S50, GEELY OKAVANGO
 
